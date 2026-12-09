@@ -1,9 +1,8 @@
 ---
 title: "nodegoat Go: data management and network analysis"
 author: 
-  - name: Sebastian Borkowski
-    email: sebastian.borkowski@unibe.ch
-    orcid: 0000-0002-8324-1939
+  - name: Stephen Hart
+    email: stephen.hart@unibe.ch
     affiliation: University of Bern
 categories: [Services]
 ---
