@@ -1,0 +1,42 @@
+---
+title: "Retrodigitization and Enhancement of Sources of Swiss History"
+subtitle: "Printed source editions of the 19th and 20th centuries, re-read by machines, structured and linked"
+description: "Printed editions of Swiss historical sources (SSRQ, EA, QW), re-read with vision language models, converted to TEI, and linked through shared registers"
+date: "2026-12-09"
+author:
+  - Tobias Hodel
+type: "Research in Machine Learning and Artificial Intelligence"
+status: ongoing
+tags: [Retrodigitization, OCR, Vision-Language Models, TEI, Registers, Entity Linking]
+categories:
+  - Project
+---
+
+From the 19th century onwards, Swiss historians edited a large body of sources in print: legal sources, records of the federal diets, charters and chronicles. These editions are still the basis of research. Most of them exist digitally only as page images or as weak OCR. Their structure is not machine-readable: where a document begins, what the editor wrote and what the source says. Their registers also end at the volume or series they belong to.
+
+This project gathers our work on these editions. Each one goes through the same steps:
+
+- **Reading:** every page is read again with vision language models (mainly Qwen3.8 on the University of Bern's GPUStack).
+- **Structure:** the text becomes TEI XML, one file per volume. Each document is split into the source text and the editors' paratext (regest, description, tradition, apparatus).
+- **Registers:** the printed registers are parsed and merged across volumes into a super-register.
+- **Linking:** persons, places and subjects are linked to authority files (HLS, Wikidata, SSRQ, Königsfelden) and to the other editions in this project.
+
+Rights are checked volume by volume, and a volume is published only once its rights are clear.
+
+## Sammlung Schweizerischer Rechtsquellen (SSRQ)
+
+121 printed volumes of the Collection of Swiss Law Sources, 82,499 pages. The edited text is separated from regests, descriptions and notes, and the registers of all volumes are merged into one cross-volume index. Volumes already available as TEI from the SSRQ itself are left out.
+
+Online with full text: [thodel.github.io/ssrq_print_pages](https://thodel.github.io/ssrq_print_pages/)
+
+## Eidgenössische Abschiede (EA)
+
+The *Amtliche Sammlung der ältern Eidgenössischen Abschiede*: the records of the federal diets from 1245 to 1798, 25,916 pages in Fraktur, printed 1839–1886 and in the public domain. Each record's description (number, place, date, archives, envoys) is separated from its text. Related diets are linked to each other, and there is a register of envoys.
+
+Online: [thodel.github.io/ea_print_pages](https://thodel.github.io/ea_print_pages/)
+
+## Quellenwerk zur Entstehung der Schweizerischen Eidgenossenschaft (QW)
+
+12 volumes (1933–1975, 5,370 pages) of charters, urbaria and chronicles. Regest, source text, tradition and apparatus are separated, and the volumes share a super-register. Prepared in agreement with the Swiss Historical Society (SGG), the publisher.
+
+Online: [thodel.github.io/qw_print_pages](https://thodel.github.io/qw_print_pages/)
