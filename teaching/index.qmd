@@ -124,7 +124,7 @@ Major and Minor students attend the same courses. In the final project, Minor st
 | Lecture series: Insights into the Digital Humanities | autumn | [dhbern.github.io/dh-lecture-series](https://dhbern.github.io/dh-lecture-series/) |
 | Lecture: Introduction to DH approaches (online only) | spring | [Digital Humanities — Introductions](/intro-lecture/index.qmd) |
 | Introduction to programming (Grundkurs Programmieren, Python) | every semester, Fridays 13:15–15:00, can be followed online | [digitale-nachhaltigkeit.unibe.ch](https://www.digitale-nachhaltigkeit.unibe.ch/studium/grundkurs_programmieren/index_ger.html) · registration via ILIAS |
-| Colloquium: Critical Algorithm Studies | spring | [Spring 2027](fs2027/index.qmd) |
+| Colloquium: Critical Algorithm Studies | spring | [Spring 2027](fs2027/index.qmd) (2027: *Past Futures*, KSL 531177) |
 | Elective seminars | every semester | [Spring 2027](fs2027/index.qmd) · [Autumn 2027](hs2027/index.qmd) |
 | Project management · PPP | autumn and spring | [ILIAS «Applied Digital Humanities»](https://ilias.unibe.ch/go/crs/3440360) |
 | Networking meeting | first Tuesday of the spring semester (2027: 23 February, 15:00–19:00) | [Spring 2027](fs2027/index.qmd) |

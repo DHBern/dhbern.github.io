@@ -3,7 +3,7 @@ title: "Semester planner"
 subtitle: "Hermione's time turner"
 description: "Pick your DH courses for a semester, see them in a weekly calendar, and check for overlaps and problems"
 date: "2026-11-12"
-date-modified: "2026-11-25"
+date-modified: "2026-12-10"
 toc: false
 page-layout: full
 resources:
@@ -128,7 +128,7 @@ Choose (1) the semester you want to plan, (2) your semester in DH, (3) Major or 
 
 ## Notes
 
-- **Data:** spring 2027 from KSL and the [semester overview](../fs2027/index.qmd) (as of 12 November 2026); autumn 2027 is [in development](../hs2027/index.qmd) and based on the autumn 2026 timetable. Courses without fixed dates are listed but not shown in the calendar.
+- **Data:** spring 2027 from KSL and the [semester overview](../fs2027/index.qmd) (as of 10 December 2026); autumn 2027 is [in development](../hs2027/index.qmd) and based on the autumn 2026 timetable. Courses without fixed dates are listed but not shown in the calendar.
 - **Checks:** overlaps are computed for every single date (holidays and the Easter break are left out). A course is marked light red as *too early* when the study plan places its block in a later semester; elective seminars and PPP / Project Management workshops are only noted, as they can be taken earlier (workshops also make up missing ECTS).
 - **Order:** the course list shows exercises (Introduction to DH, DH Lab) and the programming course first, then seminars, colloquia, lectures and the micro-credited workshops (Project Management, then PPP), followed by meetings.
 - **Specialisations:** seminars and colloquia are tagged with the specialisations they fit; courses without a tag are general. Seminars of your specialisation are marked green.
