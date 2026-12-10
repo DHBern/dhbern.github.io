@@ -2,7 +2,7 @@
 title: "Teaching overview – Spring semester 2027"
 subtitle: "Courses, workshops and programme meetings of Digital Humanities, University of Bern (FS 2027)"
 date: "2026-11-11"
-date-modified: "2026-11-19"
+date-modified: "2026-12-10"
 toc: true
 ---
 
@@ -24,18 +24,24 @@ There is no DH Lab in the spring semester. The final-year meetings take place as
 
 | Course | Type | ECTS | Dates | Place | KSL |
 |---|---|---|---|---|---|
-| **Bots: Building and Evaluating Bots for Humanities Research** | Colloquium (EN) | 3 | Mondays 10:00–12:00, from 8 March; full-day block Mon 3 May; no sessions 29 March (Easter) and 17 May (Whit Monday) | Unitobler (room tba) | 530331 |
+| **Building and Assessing Bots for Research in the Humanities** | Colloquium (EN) | 3 | Mondays 10:00–12:00, 8 March – 31 May; full-day block Mon 3 May (not yet in KSL); no sessions 29 March (Easter) and 17 May (Whit Monday) | Unitobler (room tba) | 530331 |
 | **Analysing a City: Stadtgeschichte Aarau (Image and Text)** | Seminar (DE) | 6 | Fri 30 April and Fri 7 May, 10:15–12:00 (online, Zoom) · Fri 14 May, 09:30–17:00 · Fri 21 May, 09:30–17:00 · Fri 28 May, 09:15–13:30 (presentations) | 14 May: Stadtmuseum Aarau; 21/28 May: Unitobler (room tba) | 530330 |
-| **Text Recognition: Working with Text Programmatically** | Seminar (EN) | 6 | Wednesdays 13:00–17:00: 7 April, 28 April, 5, 12, 19, 26 May, 2 June | Unitobler (room tba) | 530332 |
-| **From Information to Insights: Introduction to Data Analysis Using Open Data** (Francesco Beretta) | Seminar | 6 | Tuesdays 10:15–12:00, weekly | tba | not yet in KSL |
-| **Research Perspectives on Born-Digital** (Critical Algorithm Studies; with Digital History) – Moritz Mähr, Adrian Demleitner, Daniel Gammenthaler, Max Frischknecht and others | Colloquium | 3 | Wednesday afternoons, weekly | tba | not yet in KSL |
+| **Text Recognition: Dealing with Text Programmatically** | Seminar (EN) | 6 | Wednesdays 13:00–17:00: 7 April, 28 April, 5, 12, 19, 26 May, 2 June | Unitobler (room tba) | 530332 |
+| **From Data to Knowledge: Introduction to Data Analysis Using (Linked) Open Data** (Francesco Beretta) | Seminar (EN) | 6 | Tuesdays 14:15–16:00, 23 February – 1 June, each followed by an optional hour for exercises and Q&A (16:00–17:00); on 23 February the networking meeting is part of the course | tba | 531014 |
+| **Past Futures: Tracing Born-Digital Sources and the Making of Knowledge** (Moritz Mähr, Adrian Demleitner) | Colloquium (EN) | 3 | Wednesdays 13:00–15:00: 24 February, then 10 March – 2 June; registration until 18 February | tba | 531177 |
 | **Alt-Soc** (with Digital In/Justice) | Microcourse | 0.5 | one half day, date tba | tba | not yet in KSL |
+
+### Text encoding (Editorial Studies)
+
+| Course | Type | ECTS | Dates | Place | KSL |
+|---|---|---|---|---|---|
+| **[DH] A Hands-on Introduction to Text Encoding with XML According to the TEI Guidelines** (Silvio Raciti) | Exercise (DE) | 6 | Fridays 10:00–14:00, every other week: 5 and 19 March, 9 and 23 April, 7 and 21 May, 4 June | tba | 493521 (book the variant marked [DH]) |
 
 ### Introduction to programming
 
-| Course | Type | ECTS | Dates | Place | Registration |
+| Course | Type | ECTS | Dates | Place | KSL |
 |---|---|---|---|---|---|
-| **[Grundkurs Programmieren](https://www.digitale-nachhaltigkeit.unibe.ch/studium/grundkurs_programmieren/index_ger.html)** (Python; Research Center for Digital Sustainability) | Course, inverted classroom (DE) | 3 | Fridays 13:15–15:00 (recorded as podcast; can be followed fully online); 90-minute exam, offered twice per semester | Hauptgebäude H4 | via ILIAS |
+| **[Grundkurs Programmieren](https://www.digitale-nachhaltigkeit.unibe.ch/studium/grundkurs_programmieren/index_ger.html)** (Python; Jakob Schärer) | Course, inverted classroom (DE) | 3 | Fridays 13:15–15:00, 26 February – 4 June (recorded as podcast; can be followed fully online); 90-minute exam, offered twice per semester | Hauptgebäude H4 | 458856 |
 
 ### Online lecture
 
@@ -56,19 +62,32 @@ The workshops belong to the submodules *Presentation, Preservation, Publication*
 | Wed 17 March 2027 | 09:00–12:30 | Data Management I: Active Research Data Management | PPP | Ursula Loosli, Gero Schreier | 515972 |
 | Wed 17 March 2027 | 13:30–17:00 | Data Management II: Publishing Data | PPP | Ursula Loosli, Gero Schreier | 515974 |
 | Thu 18 March 2027 | 09:00–12:30 | Data Management III: Planning Research Data Management | ProjM | Ursula Loosli, Gero Schreier | 515975 |
+| Wed 7 April 2027 | 09:00–12:00 | Open Access II: Journal Workflows, Best Practices and Image Rights | PPP | Katharina Böhmer Missfelder | 530408 |
 | Wed 5 May 2027 | 09:00–13:00 | Publishing and Re-using Images: Introduction to the International Image Interoperability Framework (IIIF) | PPP | Ursula Loosli | 516158 |
-| tba | | Open Access II | PPP | | 530408 |
-| tba | | Introduction to HERMES | ProjM | | 530409 |
-| tba | | Knowledge Management | ProjM | | 530410 |
-| tba | | Project Organization | ProjM | | 530411 |
+| tba | | Introduction to HERMES | ProjM | | not yet in KSL |
+| tba | | Knowledge Management | ProjM | | not yet in KSL |
+| tba | | Project Organization | ProjM | | not yet in KSL |
 
 The data management and IIIF workshops take place at the University Library Bern (room tba). Dates marked *tba* will be added here as soon as they are fixed.
+
+## Digital In/Justice workshops
+
+Four half-day workshops of the *Digital In/Justice* series, each worth 0.5 ECTS and booked individually in KSL.
+
+| Date | Time | Workshop | Instructor | KSL |
+|---|---|---|---|---|
+| Thu 4 March 2027 | 14:15–17:30 | Hands-on Local Generative AI for the Unibe Community | Elena Spadini | 531184 |
+| Thu 18 March 2027 | 14:15–17:30 | Designing for Digital Justice: Rethinking Technologies Together | Tommaso Elli | 531185 |
+| Thu 29 April 2027 | 14:15–17:30 | What Even Is Social Media? A Workshop on Alternative Approaches to Social Media Infrastructures | Adrian Demleitner | 531186 |
+| Thu 13 May 2027 | 14:15–17:30 | Own Your AI Stack: Agents | David Herrmann | 531187 |
 
 ## Networking meeting (Application module)
 
 | Date | What |
 |---|---|
 | Tue 23 February 2027 (first Tuesday of the semester), 15:00–19:00, place tba | Networking meeting: institutions present projects for the applied working phase (Major, module Application) |
+
+In KSL, the networking meeting is part of the first session of *From Data to Knowledge* (531014).
 
 ## Final year and doctoral programme
 
@@ -84,66 +103,197 @@ Meetings for students writing their Master thesis (Major and Minor) and for doct
 
 ## Course descriptions
 
-::: {.callout-note title="First draft"}
-The descriptions below are drafts. The descriptions in KSL are binding.
+::: {.callout-note title="From KSL"}
+The descriptions below are taken from KSL (as of 10 December 2026). KSL is binding.
 :::
 
 ### Building and Assessing Bots for Research in the Humanities
-*Colloquium · 3 ECTS · Tobias Hodel · Mondays 10:00–12:00 from 8 March, full-day block on 3 May, presentations in the following weeks*
+*Colloquium · 3 ECTS · Tobias Hodel · in English · Mondays 10:00–12:00 from 8 March, full-day block on 3 May*
 
-Chatbots based on large language models are becoming part of how students and researchers search for, read and summarise historical information. Starting from the pilot project *Swiss History Bot*, the colloquium asks whether a chatbot can become a source-traceable research tool. Participants **build** bots on a curated corpus (HLS, Dodis, infoclio.ch, e-periodica), combining a knowledge graph with a vector database (GraphRAG) and running on the University of Bern's own LLM infrastructure, and **assess** them: is every claim traceable to a source, how often does the bot hallucinate (curated test set), and is it useful for students, teachers and researchers?
+Chatbots and agents based on large language models (LLMs) are becoming part of the way students and researchers search for, read, and summarise historical information. Off-the-shelf systems produce convincing but often unverifiable text. This colloquium asks what a bot has to look like to be useful for research in the humanities – and how we can tell whether it is.
+
+Over the semester, we assess bots that answer questions in natural language and discuss the relationships between statements and a fully referenced source. We learn how retrieval-augmented generation (RAG) works on scholarly and source corpora. Existing bot projects and prototypes serve as objects of evaluation; one of them is the “Swiss History Bot”, a proof-of-concept chatbot for Swiss history that draws on entries of the Historical Dictionary of Switzerland, journal articles from e-periodica and content from infoclio.ch. We pursue the following questions:
+
+- How can a collection of historical texts and data be turned into a corpus that a bot can use responsibly (selection, preparation, metadata, rights)?
+- How can answers be tied to verifiable sources, and how are uncertainty and competing interpretations made visible?
+- Which criteria and test sets allow us to assess a bot (e.g. citation integrity, unsupported claims, usefulness for students and researchers, coverage)?
+- Which tasks suit a bot as a discovery and analysis tool in the humanities and where should it not be used?
+- What changes for research practice and teaching once such tools are a permanent feature of the historian’s toolkit?
+
+The colloquium combines inputs and discussion of readings with hands-on work on building and evaluating bots, including the Swiss History Bot. The full-day block on 3 May 2027 allows for concentrated work; participants present their results in the weeks that follow.
 
 ### Eine Stadt analysieren: Stadtgeschichte Aarau (Bild und Text)
 *Seminar · 6 ECTS · Tobias Hodel · in German · two online sessions, two full days, presentations*
 
-Digital and public history through a project, in collaboration with the authors of the *Stadtgeschichte Aarau*. Students work with sources on the population (address books, resident registers, census data, city maps) and on public discourse (*Aarauer Neujahrsblätter* on e-periodica). No programming skills are needed; some Python is introduced. Students deliver a group presentation, an individual handout (4–5 pages) and a blog post on their project for a wider audience; the grade is the average of all parts.
+Wie verändert sich eine Stadt – und wie wird über sie gesprochen? Das Seminar nimmt das Projekt «Stadtgeschichte Aarau» zum Ausgangspunkt und verbindet Digital und Public History: Gemeinsam mit den Autorinnen und Autoren werden Materialien, Themen und Ansätze der Stadtgeschichte erschlossen, eigene Fragestellungen entwickelt und mit digitalen Methoden bearbeitet.
+
+Im Zentrum stehen zwei Quellengruppen: Zum einen Quellen zur Entwicklung der Bevölkerung und zur Stadtidentität – Adressbücher, Einwohnerverzeichnisse, Volkszählungen und historische Stadtpläne –, die statistisch und räumlich ausgewertet werden. Zum anderen Quellen für Diskurse und Debatten über die Stadt, etwa die Aarauer Neujahrsblätter (via e-periodica) und gegebenenfalls digitalisierte Zeitungen (impresso, e-newspaperarchives.ch). Wir gehen folgenden Fragen nach:
+
+- Wie lässt sich die Entwicklung der Bevölkerung einer Stadt aus Adressbüchern, Verzeichnissen und Volkszählungen quantitativ nachvollziehen?
+- Was zeigen historische Stadtpläne und andere Bildquellen über den Wandel und das Selbstbild der Stadt?
+- Wie lassen sich Diskurse über die Stadt in gedruckten Texten wie den Neujahrsblättern aufspüren und auswerten?
+- Welche digitalen Methoden und Werkzeuge eignen sich für welche Quellen – und was leisten sie nicht?
+- Wie vermittelt man Ergebnisse historischer Arbeit in einem Blogpost einem interessierten Publikum?
+
+Das Seminar findet als Kombination aus zwei Online-Sitzungen (30.04. und 07.05.2027), zwei ganztägigen Terminen vor Ort (14.05.2027 im Stadtmuseum Aarau, 21.05.2027 an der Unitobler in Bern), in denen in Gruppen an eigenen Themen gearbeitet wird, und den Präsentationen am 28.05.2027 (Unitobler) statt. Es werden keine Programmierkenntnisse vorausgesetzt; teilweise wird Python zum Prozessieren der Daten eingesetzt.
+
+*Assessment:* group presentation, an individual handout (4–5 pages) and a blog post on the project for a wider audience; the grade is the average of all parts.
 
 ### Text Recognition: Dealing with Text Programmatically
-*Seminar · 6 ECTS · Tobias Hodel · Wednesdays 13:00–17:00, seven sessions from 7 April to 2 June*
+*Seminar · 6 ECTS · Tobias Hodel · in English · Wednesdays 13:00–17:00, seven sessions from 7 April to 2 June*
 
-An introduction to automated text recognition: the basics of OCR and HTR (pipeline, CER/WER metrics), eScriptorium and Kraken, open models and HTR-United, as well as TrOCR and vision-language models (GPT-4o, Gemini, open VLMs). The seminar is based on the open teaching resource [thodel.github.io/atr](https://thodel.github.io/atr/) (CC BY 4.0), with quiz and literature list, and on the open-access book *Automated Text Recognition* (Schonhardt, Geelhaar, Hodel, Odstrčilík; Bielefeld University Press, 2026).
+Automated text recognition (ATR) – optical character recognition (OCR) for print and handwritten text recognition (HTR) for manuscripts – has become a basic infrastructure for working with historical sources: it turns images of pages into text that can be searched, analysed and edited. This seminar introduces the principles, platforms and best practices of ATR and shows how recognised text can be handled programmatically.
 
-### From Information to Insights: Introduction to Data Analysis Using Open Data
-*Seminar · 6 ECTS · Francesco Beretta · Tuesdays 10:15–12:00, weekly*
+The seminar is based on the open teaching resource and book “Automated Text Recognition: Theory, Platforms, Best-Practices” (Schonhardt, Geelhaar, Hodel, Odstrčilík; Bielefeld University Press, 2026). It covers the classical recognition pipeline and its evaluation (CER/WER), the challenges of historical documents, the open-source platform eScriptorium with the Kraken engine (workflow, training, export), shared models and training data (HTR-United), and modern approaches such as transformer-based OCR (TrOCR) and vision-language models. Central questions are:
 
-An introduction to data analysis with open data: from finding and preparing information to deriving insights. *Description to follow.*
+- How does a recognition pipeline work, and where do errors arise with historical documents?
+- How do we measure and compare the quality of recognition results (e.g. CER and WER)?
+- When can existing models be used, and when is training or fine-tuning a model worthwhile?
+- What can vision-language models contribute to text recognition – and what are their limits?
+- How can recognised text be exported and processed programmatically for further analysis?
 
-### Research Perspectives on Born-Digital
-*Colloquium · 3 ECTS · Critical Algorithm Studies · with Digital History · Moritz Mähr, Adrian Demleitner, Daniel Gammenthaler, Max Frischknecht and others · Wednesday afternoons, weekly*
+The seminar meets on Wednesdays in two 90-minute units and combines short inputs with hands-on exercises with the tools and materials of the [teaching resource](https://thodel.github.io/atr/).
 
-Current approaches and projects on researching born-digital artefacts in the Digital Humanities and Digital History. Inputs and guest lectures present recent and ongoing research on artefacts such as databases, video games and source code.
+### From Data to Knowledge: Introduction to Data Analysis Using (Linked) Open Data
+*Seminar · 6 ECTS · Francesco Beretta · in English · Tuesdays 14:15–16:00, optional exercise hour 16:00–17:00*
+
+This seminar will introduce students to some of the key data analysis methodologies used in the humanities and social sciences (HSS), including descriptive statistics, multivariate analysis, network analysis, and the spatial projection of features. Participants will also learn about some classical machine learning approaches such as clustering, community detection and logistic regression. Using information in form of open data, and notably of Linked Open Data (LOD) (DBpedia, Wikidata, as well as German and French libraries), students will define research questions they wish to address regarding their chosen topic. They will then learn how to retrieve, clean and prepare data in order to apply analysis tools. They will gain new insights from the collected LOD information and discover how to answer research questions in the HSS domain and generate new knowledge from existing data.
+
+Each student's individual seminar work will be documented in a GitHub repository comprising a project description, Jupyter notebooks detailing the analysis process, and web pages presenting the research process and results, including figures and comments. The aim is to present the insights discovered as a narrative and provide full documentation of the underlying process.
+
+Participants will need to bring their own laptops to the seminar. While previous Python skills are not required, they can be quite helpful.
+
+### Past Futures: Tracing Born-Digital Sources and the Making of Knowledge
+*Colloquium · 3 ECTS · Moritz Mähr, Adrian Demleitner · in English · Wednesdays 13:00–15:00*
+
+How do born-digital sources and their technical conditions shape the production of knowledge? What does it mean to study the past through materials that were created, stored, and transmitted digitally? How do file formats, software, hardware, databases, and digital platforms influence what survives, what can be studied, and how historical evidence is interpreted?
+
+This research colloquium brings together MA and PhD students from Digital Humanities and related disciplines to explore these questions through shared readings and discussions of ongoing research. It approaches born-digital sources broadly, including software and video games, digital literary archives, internet documents, social media, source code and research databases. Participants might, for example, examine the source code of a historical video game, analyze different versions of a digital manuscript, discuss the limitations of a social media dataset, or reflect on how database structures shape research findings. The format encourages exchange between MA and PhD students through hands-on engagement with born-digital research.
+
+The colloquium emphasizes the relationship between digital sources, their technical and institutional conditions, and the knowledge produced through their analysis. It provides a space for methodological reflection and development, interdisciplinary exchange, practical engagement with born-digital sources, and constructive feedback on research in progress. Participants do not need an existing research project involving born-digital sources; they may also bring methodological questions or work with examples provided by the session leads.
 
 ### Alt-Soc
 *Microcourse · 0.5 ECTS · one half day · with Digital In/Justice*
 
 *Description to follow.*
 
+### A Hands-on Introduction to Text Encoding with XML According to the TEI Guidelines
+*Exercise · 6 ECTS (variant [DH]) · Silvio Raciti · Editorial Studies · in German · Fridays 10:00–14:00, every other week*
+
+Cutting edge digital scholarly editions rely on representations of texts in XML (Extensible Markup Language) code according to the standards set by the Text Encoding Initiative (TEI). The course teaches the fundamentals of XML and of the TEI P5 guidelines. Participants will encode and annotate texts from the scholarly Jeremias Gotthelf edition using the XML editor Oxygen. Additionally, the students explore some of the software’s most helpful features as well as the further processing of XML coded texts.
+
+No prerequisites in programming or reading German cursive are required. Bring your own device course ([system requirements](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html)). Instructions for installing the software and license data will be provided in advance. Following prior consultation with the lecturer, participants apply text encoding to a project of their own devising (e.g. a mini edition).
+
+### Grundkurs Programmieren
+*Course · 3 ECTS · Jakob Schärer · Institute of Computer Science · in German · Fridays 13:15–15:00*
+
+Alle reden von Digital Skills – wir unterrichten diese für Nicht-Informatiker\*innen! Die Fähigkeit, Computer nicht einfach nur passiv als Anwendende zu nutzen, sondern diese aktiv zu programmieren, ist heute unabdingbar in allen Studienrichtungen und im gesamten Wissenschaftsbetrieb. Der Grundkurs Programmieren bietet einen Einstieg in dieses Thema und rüstet die Teilnehmenden dazu aus, sich weiterhin auch selbstständig weiterzubilden.
+
+Der Kurs beinhaltet eine Einführung in das «Scientific Computing» mit der Programmiersprache Python. Er wird in einer «Inverted Classroom»-Methodik unterrichtet: Die Studierenden bearbeiten den Lerninhalt selbstständig und im eigenen Tempo. Dazu gibt es Peer-Feedback über ein Forum und eine Präsenzstunde (jeweils freitags 13:15–15:00), in der die wichtigsten Themen der Woche zusammengefasst werden und Fragen gestellt werden können. Details: [unibe.ch/programmieren](https://www.unibe.ch/programmieren).
+
 ### Digital Humanities — Introductions
 *Lecture · 3 ECTS · online only*
 
-Seventeen researchers from Swiss and European universities present major research areas and methods of the Digital Humanities in recorded lectures, which can be worked through in any order. Assessment is an open-book multiple-choice exam. See the [course page](/intro-lecture/index.qmd).
+Digital Humanities is a field of computer-based research in the humanities and social sciences. The lecture series provides an overview over the most important developments and research priorities in the Digital Humanities at Swiss universities & cooperation partners abroad and is organised with the support of the initiative Digital Humanities Switzerland (DHCH). The interdisciplinary and inter-university event is aimed at all students, no prior expertise in Digital Humanities is necessary.
+
+The course takes place online: the individual lectures can be viewed as videos on Tobira, the video portal of the University of Bern (password-protected; the password is sent to all students registered in KSL). There is one consultation hour via Zoom on Tuesday, 25 May 2027, 12:30–13:30, in which students can exchange with the lecturer in an open discussion (registration via Zoom). See the [course page](/intro-lecture/index.qmd).
+
+### Workshops
+
+#### Data Management I: Active Research Data Management
+*PPP · 0.5 ECTS · Ursula Loosli, Gero Schreier · Wed 17 March 2027, 09:00–12:30*
+
+Active research data management, the management of research data during an ongoing project, is an essential part of good scientific practice. Participants learn how to increase the efficiency of individual work processes and collaborations in larger teams by structuring data systematically. They will learn how to describe data with metadata and other forms of documentation in order to make the collection, preparation, and analysis of data transparent, thereby increasing the (re)usability of research data. In addition, concrete methods will be presented for ensuring the integrity and availability of data through a storage strategy, and for protecting data from loss and unauthorized access.
+
+#### Data Management II: Publishing Data
+*PPP · 0.5 ECTS · Ursula Loosli, Gero Schreier · Wed 17 March 2027, 13:30–17:00*
+
+Publishing research data at the end of a project, as a supplement to a book or article publication, or as a stand-alone publication is essential for documenting research results transparently and making them available for reuse by other researchers. Therefore, it is required by research funding agencies such as the Swiss National Science Foundation. However, some data – e.g., personal data – cannot always be shared openly for legal and ethical reasons. In this module, participants learn to apply typical workflows for publishing data in accordance with current best practices. They familiarize themselves with standards in the area of persistent identifiers (PID) and learn to select and apply licenses for their own data publication. Finally, access restrictions depending on the sensitivity of the data will also be discussed. An additional focus will be on finding and evaluating data for participants’ own project.
+
+#### Data Management III: Planning Research Data Management
+*ProjM · 0.5 ECTS · Ursula Loosli, Gero Schreier · Thu 18 March 2027, 09:00–12:30*
+
+Data management plans (DMPs) are an indispensable tool for the organization of individual work in research projects, but also for project planning and management. They help researchers keep track of their data and systematically plan their research data management activities. The early creation and continuous development of a DMP is central to this process. This enables researchers to address specific challenges (e.g., handling large amounts of data, managing sensitive data, or archiving data) at an early stage. Participants learn about the benefits of DMPs at different stages of the project life cycle, develop practical skills using concrete examples, and create a first draft DMP for their own project.
+
+#### Open Access II: Journal Workflows, Best Practices and Image Rights
+*PPP · 0.5 ECTS · Katharina Böhmer Missfelder · Wed 7 April 2027, 09:00–12:00*
+
+Open Access I introduces open access and open science from the point of view of readers and authors: finding and judging trustworthy publications, rights and licences, publication versions and peer review as quality assurance. Open Access II does not repeat this. It looks at open access publishing from the inside, as seen by a journal's editorial team.
+
+Participants learn how workflows in scholarly (Diamond) open access journals are organised, from submission to publication, and what happens along the way: peer review, copy-editing (Lektorat), style sheets, formatting and typesetting, communication with authors and the editorial board, and time management. The workshop presents best practices for these steps, with a focus on the review process and on copy-editing.
+
+A second focus is on rights, especially image rights: how to clarify the rights to images, how to approach museums, libraries and archives, and what to consider when editing and presenting images in a publication. The workshop draws on the experience of the Open Access Lab of Digital Humanities at the University of Bern, which advises editorial teams, editorial boards and authors of open access journals.
+
+#### Publishing and Re-using Images: Introduction to IIIF
+*PPP · 0.5 ECTS · Ursula Loosli · Wed 5 May 2027, 09:00–13:00*
+
+The International Image Interoperability Framework (IIIF) is a set of open standards for the publication, manipulation and reuse of high-quality digital images across the web. These standards are widely adopted in libraries, archives, and collections and they guide best practices for image distribution. This submodule of the PPP course within the Digital Humanities Major Master program introduces participants to the basic concepts and workflows of IIIF, as well as ways to use it for their own projects. Through hands-on exercises and practical examples, participants will gain conceptual and technical insights into how IIIF supports the sustainable and interoperable use of digital images within the humanities. The submodule covers everything from image manipulation and annotation to publication via the UB IIIF server. While it is helpful to have some background in data management (e.g. the RDM I – III submodules within the DH program, offered by Open Science/UB), this is not a requirement.
+
+Information on a bibliography will be communicated shortly before the workshop.
+
+#### Hands-on Local Generative AI for the Unibe Community
+*Digital In/Justice · 0.5 ECTS · Elena Spadini · Thu 4 March 2027, 14:15–17:30*
+
+As concerns about data privacy, intellectual property, environmental impact and hidden labour in the AI economy are being raised regarding commercial GenAI platforms, there is a need for local alternatives. This workshop will empower participants to use Large Language Models (LLMs) on the university-managed infrastructure.
+
+During this half-day course, we will introduce technical terminology, explore the infrastructure components, discuss models and prompting, and do hands-on exercises using the Unibe GPUStack via its graphical interface and API.
+
+No prior knowledge or technical skills are required, this is a gentle introduction.
+
+#### Designing for Digital Justice: Rethinking Technologies Together
+*Digital In/Justice · 0.5 ECTS · Tommaso Elli · Thu 18 March 2027, 14:15–17:30*
+
+Social media, online maps, search engines, AI chatbots: we use digital technologies every day because they make many things faster and easier. While they prove useful, many “incidents” show that they are not neutral: they are built by people who make choices about what they should do, who they are for and what counts as “working well”. Those choices can favour some people and leave others out. A hiring tool that learns from past decisions can end up repeating old prejudices; a face-recognition system trained mostly on photos of light-skinned people can work worse for everyone else.
+
+Many of these services are free because we pay for them with our data: what we search, buy and watch, where we go, who we talk to. In the “data economy,” companies collect this information from millions of people and use it to their advantage: to sell advertising, improve products or train AI. A few big actors decide how data is collected and used, and the people the data comes from have little say.
+
+So how can we make digital technologies work better for everyone? One possible answer is participatory design: instead of designing for people, we design with them. The people who will use a technology, or who will be affected by it, take part in shaping it, because they know things about their own lives that designers, lawyers, and engineers don’t. Still, participatory design is not a magic solution and it has limits of its own.
+
+In this module we will look at what participatory design is, where it comes from and how it has been applied to digital technologies and data. We will discuss real examples to understand what they achieved and where they fell short. Finally, we will reflect on the limits of this approach and the questions that are still open.
+
+The module mixes short lectures with hands-on activities. No previous knowledge is required.
+
+#### What Even Is Social Media? Alternative Approaches to Social Media Infrastructures
+*Digital In/Justice · 0.5 ECTS · Adrian Demleitner · Thu 29 April 2027, 14:15–17:30*
+
+Various events and insights have sensitised many regular users of popular social media platforms to their problems, from large-scale, ethically questionable psychological experiments and lawsuits over algorithms that foster dependency in teenagers to the spread of false information and the instigation of violence and oppression against minorities.
+
+But after all, social media is just simple software that organises the exchange of text and media between users of the same platform. The desire for exchange, collaboration, and communication in a shared digital environment has been present since the early days of computing and the advent of the Unix operating system, which included such possibilities from the start. Our dependency on profit-driven companies, with their extractivist drive to serve shareholders no matter the cost, is in stark contrast to the relatively simple, long-solved problem of sharing and communication among participants in the same digital environment.
+
+Recent socio-political and technological developments have made alternative approaches to social media popular again. These range from very small-scale tilde (~) server communities to the Black-owned Bluesky alternative BlackSky and, of course, the Fediverse, a decentralised and federated form of social media whose best-known platform is Mastodon. This workshop will highlight some of these projects and approaches, explain how to join or set up such infrastructures, and showcase a practical example of running a Mastodon server at home with minimal investment. The workshop will conclude with extended discussions and the organisation of follow-ups and support groups to put into practice what was learned and talked about.
+
+#### Own Your AI Stack: Agents
+*Digital In/Justice · 0.5 ECTS · David Herrmann · Thu 13 May 2027, 14:15–17:30*
+
+Delegating work to a language model is on offer everywhere by now: in the assistants built into our office applications, in autonomous coding agents that run commands on their own. Many of these tools are opaque, using them productively takes more than a well-written prompt, and some of them carry real security risks.
+
+There is less machinery behind them than the marketing suggests. The basic design principles of today’s LLM agents are few, and knowing them lets you judge which problems an LLM agent is suited to and which it is not. It also makes the tools modifiable: you can connect an agent to your own data and services through MCP servers, or develop a small “agentic” tool yourself.
+
+In this course we will look into the inner workings of LLM agents: the harness that parses model output and runs the procedures it describes, tool descriptions, and the Model Context Protocol (MCP). We will see how an open source coding agent is configured, how an MCP server is hooked up to it, and how the University’s own infrastructure can be used programmatically to serve as the model behind such a setup. We will also look at how these tools are put to work in practice: instruction files (“skills”) that hand an agent a routine for a recurring task, and the loops people build around an agent to have it work towards a goal over many steps.
+
+Some familiarity with the command line is useful. Programming experience is not required.
 
 ## Calendar at a glance
 
 | Week of | Mon | Tue | Wed | Thu | Fri |
 |---|---|---|---|---|---|
-| 22 February | | Networking meeting (15:00–19:00) | | | |
-| 1 March | | Data analysis (Beretta) | Born-Digital colloquium | | |
-| 8 March | Bots | Data analysis (Beretta) | Born-Digital colloquium | | |
-| 15 March | Bots | Final year: progress report | PPP: Data Management I + II | ProjM: Data Management III | |
-| 22 March | Bots | | | | |
+| 22 February | | Data to Knowledge · Networking meeting (15:00–19:00) | Past Futures | | |
+| 1 March | | Data to Knowledge | | DIJ: Local GenAI | TEI |
+| 8 March | Bots | Data to Knowledge | Past Futures | | |
+| 15 March | Bots | Data to Knowledge · Final year: progress report | Past Futures · PPP: Data Management I + II | ProjM: Data Management III · DIJ: Digital Justice | TEI |
+| 22 March | Bots | Data to Knowledge | Past Futures | | |
 | *29 March* | *Easter break* | | | | |
-| 5 April | Bots | | Text Recognition | | |
-| 12 April | Bots | | | | |
-| 19 April | Bots | Final year: status report · DHCH doctoral afternoon | | | |
-| 26 April | Bots | | Text Recognition | | Aarau (online) |
-| 3 May | Bots (full day) | | Text Recognition · PPP: IIIF | *Ascension Day* | Aarau (online) |
-| 10 May | Bots | | Text Recognition | | Aarau (Stadtmuseum Aarau) |
-| 17 May | *Whit Monday* | | Text Recognition | | Aarau (Bern) |
-| 24 May | Bots | | Text Recognition | | Aarau (presentations) |
-| 31 May | Bots | Final-year presentations | Text Recognition | | |
+| 5 April | Bots | Data to Knowledge | Text Recognition · Past Futures · PPP: Open Access II | | TEI |
+| 12 April | Bots | Data to Knowledge | Past Futures | | |
+| 19 April | Bots | Data to Knowledge · Final year: status report · DHCH doctoral afternoon | Past Futures | | TEI |
+| 26 April | Bots | Data to Knowledge | Text Recognition · Past Futures | DIJ: Social Media | Aarau (online) |
+| 3 May | Bots (full day) | Data to Knowledge | Text Recognition · Past Futures · PPP: IIIF | *Ascension Day* | Aarau (online) · TEI |
+| 10 May | Bots | Data to Knowledge | Text Recognition · Past Futures | DIJ: Agents | Aarau (Stadtmuseum Aarau) |
+| 17 May | *Whit Monday* | Data to Knowledge | Text Recognition · Past Futures | | Aarau (Bern) · TEI |
+| 24 May | Bots | Data to Knowledge | Text Recognition · Past Futures | | Aarau (presentations) |
+| 31 May | Bots | Data to Knowledge · Final-year presentations | Text Recognition · Past Futures | | TEI |
 | 30 August | | Master thesis defences · doctoral exchange | | | |
 
-The online lecture *Digital Humanities — Introductions* runs throughout the semester and is not shown in the calendar. The weekly courses of Francesco Beretta (Tuesdays 10:15–12:00) and the Born-Digital colloquium (Wednesday afternoons) are shown only in the first weeks, as their exact dates are not yet fixed.
+The online lecture *Digital Humanities — Introductions* and the *Grundkurs Programmieren* (Fridays 13:15–15:00) are not shown in the calendar. *DIJ* = Digital In/Justice workshop; *TEI* = text encoding exercise (Editorial Studies).
 
-*Last updated: 19 November 2026. Dates and rooms may still change; KSL is the binding source.*
+*Last updated: 10 December 2026. Dates and rooms may still change; KSL is the binding source.*
