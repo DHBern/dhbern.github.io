@@ -38,7 +38,7 @@ When you use generative AI for an analysis, we recommend that you **run the task
 
 ## Which systems to use
 
-We suggest using **fully local systems or systems run by the university**, in particular **[GPUStack of the University of Bern](gpustack/index.qmd)**: your texts stay on the university's servers. The page on GPUStack explains how to get access and which models are available. To work with an AI agent on your own files, use [UniBE OpenHands](openhands/index.qmd), a Mac app that runs on GPUStack.
+We suggest using **fully local systems or systems run by the university**, in particular **[GPUStack of the University of Bern](gpustack/index.qmd)**: your texts stay on the university's servers. The page on GPUStack explains how to get access and which models are available. To work with an AI agent on your own files, use [UniBE OpenHands](openhands/index.qmd) (experimental; macOS, Windows, Linux), which runs on GPUStack.
 
 In spring 2027 the workshop *Hands-on Local Generative AI for the Unibe Community* (KSL 531184, 4 March 2027) introduces GPUStack; see the [spring semester overview](../fs2027/index.qmd#digital-injustice-workshops).
 

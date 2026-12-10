@@ -44,7 +44,7 @@ print(answer.choices[0].message.content)
 An API key works like a password. Never send it by e-mail or chat and never upload it to GitHub. If it gets out, delete it in GPUStack and create a new one.
 :::
 
-For an AI agent on your own computer that uses GPUStack, see [UniBE OpenHands](../openhands/index.qmd) (Mac app) or the step-by-step guide [unibe-agent](https://thodel.github.io/unibe-agent/) (Docker, in German).
+For an AI agent on your own computer that uses GPUStack, see [UniBE OpenHands](../openhands/index.qmd) (experimental; macOS, Windows, Linux) or the step-by-step guide [unibe-agent](https://thodel.github.io/unibe-agent/) (Docker, in German).
 
 ## Models
 

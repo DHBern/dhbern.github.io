@@ -1,42 +1,80 @@
 ---
-title: "UniBE OpenHands: an AI agent on your Mac"
-subtitle: "OpenHands as a Mac app, with the language models on the University of Bern's GPUStack"
+title: "UniBE OpenHands: an AI agent on your own computer"
+subtitle: "OpenHands for macOS, Windows and Linux, with the language models on the University of Bern's GPUStack"
 date: "2026-12-10"
 date-modified: "2026-12-10"
 toc: true
 ---
 
-[OpenHands](https://github.com/OpenHands/OpenHands) is an AI agent: it reads files, writes code and runs commands in a working folder on your computer. **UniBE OpenHands** packages it as a Mac app for members of the University of Bern. The language models behind it run on the university's own [GPUStack](../gpustack/index.qmd), not at a commercial provider.
+[OpenHands](https://github.com/OpenHands/OpenHands) is an AI agent: it reads files, writes code and runs commands in a working folder on your computer. **UniBE OpenHands** packages it for members of the University of Bern. The language models behind it run on the university's own [GPUStack](../gpustack/index.qmd), not at a commercial provider.
 
 UniBE OpenHands is offered by Digital Humanities at the University of Bern; it is not a product of the OpenHands project.
 
+```{=html}
+<style>
+.experimental.callout { border: 2px solid #c8102e !important; border-radius: 4px; }
+</style>
+```
+
+::: {.callout-important .experimental title="Experimental – no warranty"}
+UniBE OpenHands is experimental. It is provided as is, without any warranty and without support guarantees; you use it at your own risk. Keep backups of the files you let the agent work on.
+:::
+
 ::: {.callout-tip title="Download"}
-Releases, skills and extensions: **[github.com/DHBern/unibe-openhands](https://github.com/DHBern/unibe-openhands)** · [Releases](https://github.com/DHBern/unibe-openhands/releases)
+**Current version: 0.10.1** (10 December 2026) · [Release page](https://github.com/DHBern/unibe-openhands/releases/latest) · Repository with skills and extensions: [github.com/DHBern/unibe-openhands](https://github.com/DHBern/unibe-openhands)
 :::
 
 ## What you need
 
-- a Mac with macOS 13 or newer (Apple chip or Intel)
 - the university network or the [university VPN](https://serviceportal.unibe.ch/esc?id=kb_article_view&sysparm_article=KB0010032)
 - an API key from [gpustack.unibe.ch](https://gpustack.unibe.ch), which you create yourself after signing in with your Campus Account (see [GPUStack: access](../gpustack/index.qmd#from-your-own-programs-api))
+- about 10 GB of free disk space (the OpenHands image alone is about 6 GB)
+
+| System | Also needs | Download |
+|---|---|---|
+| macOS 13 or newer | nothing else | [UniBE-OpenHands-0.10.1.dmg](https://github.com/DHBern/unibe-openhands/releases/download/v0.10.1/UniBE-OpenHands-0.10.1.dmg) |
+| Windows 10/11 | [Docker Desktop](https://docs.docker.com/desktop/setup/install/windows-install/) with Linux containers | [UniBE-OpenHands-0.10.1-Setup.exe](https://github.com/DHBern/unibe-openhands/releases/download/v0.10.1/UniBE-OpenHands-0.10.1-Setup.exe) |
+| Linux | [Docker Engine](https://docs.docker.com/engine/install/) with the Compose plugin, `python3`, `curl` | `install.sh` (see below) |
+
+The release lists the checksums of all files in `SHA256SUMS`. Version 0.10.1 is based on OpenHands agent-canvas 1.38.0 and comes with the models `qwen3.8-27b` (default), `gpt-oss-120b` and `qwen4-35b-a3b`.
 
 ## Installing
 
-1. On the [Releases](https://github.com/DHBern/unibe-openhands/releases) page, download `UniBE-OpenHands-<version>.dmg` and open it.
-2. Drag the app into *Applications* and start it. The app is not registered with Apple: on the first start, choose *Open Anyway* under System Settings → Privacy & Security.
+### macOS
+
+1. Open the DMG and drag the app into *Applications*.
+2. Start the app. It is not registered with Apple: on the first start, choose *Open Anyway* under System Settings → Privacy & Security.
 3. The setup assistant asks for your GPUStack key and a working folder and sets up the rest.
 
-Each release lists the checksums of its files in `SHA256SUMS`.
+### Windows
+
+1. Install Docker Desktop and start it once.
+2. Run `UniBE-OpenHands-0.10.1-Setup.exe`. The installer is not signed: when Windows shows "Windows protected your PC", choose *More info* → *Run anyway*. No administrator rights are needed.
+3. At the end the setup opens in a window: enter your key and wait.
+4. Afterwards, start it from the Start menu → *UniBE OpenHands*.
+
+### Linux
+
+```bash
+curl -fsSLO https://raw.githubusercontent.com/DHBern/unibe-openhands/main/install.sh
+bash install.sh
+```
+
+The script downloads the latest release, checks its checksum and sets everything up; it does not need `sudo`, but your account must be allowed to use Docker (group `docker`). Then `unibe-openhands open` opens the interface in your browser, `unibe-openhands doctor` runs a diagnosis and `unibe-openhands down` stops it.
+
+## Known limitations (0.10.1)
+
+- The app and the installer are not signed; macOS and Windows warn on the first start.
+- Windows has not yet been tested throughout with Docker Desktop; updates and the commands for skills and sources are still missing there.
+- Linux with SELinux or rootless Docker is untested.
 
 ## Skills and extensions
 
-- **Skills** teach the agent a particular task (for example drafting e-mail replies, or Word documents in the University of Bern's corporate design). Install one with `unibe-openhands skill install <name>`; it is then available in every new conversation.
-- **Extensions** are separate programs next to OpenHands (for example *live-notes*, which takes notes from meetings).
+- **Skills** teach the agent a particular task (for example drafting e-mail replies, or Word documents in the University of Bern's corporate design). Install one with `unibe-openhands skill install` followed by its name; it is then available in every new conversation.
+- **Extensions** are separate programs next to OpenHands (for example *live-notes* for macOS, which takes notes from meetings).
 
 The current list is in the [repository](https://github.com/DHBern/unibe-openhands#skills).
 
 ## Using it responsibly
 
 The agent works with your files and can run commands: give it a folder for the task, not your whole home directory, and check what it produces. Our [guidelines on generative AI in your studies](../index.qmd) apply, including the statement on its use in work you submit.
-
-Prefer Docker on Windows or Linux? The step-by-step guide [unibe-agent](https://thodel.github.io/unibe-agent/) (in German) runs OpenHands in Docker with the same GPUStack models.
