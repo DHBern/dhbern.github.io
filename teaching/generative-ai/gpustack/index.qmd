@@ -1,0 +1,74 @@
+---
+title: "GPUStack: generative AI on the University of Bern's servers"
+subtitle: "Access and models of the university's own AI service"
+date: "2026-12-10"
+date-modified: "2026-12-10"
+toc: true
+---
+
+[GPUStack](https://gpustack.unibe.ch) is the University of Bern's own service for generative AI. The models run on the university's servers, so your texts and data are not passed to a commercial provider. You can use the models in the browser or from your own programs through an API that is compatible with the OpenAI API.
+
+This page belongs to our [guidelines on generative AI in your studies](../index.qmd).
+
+## Access
+
+- **Who:** everyone with a Campus Account of the University of Bern. You sign in with the university login (SSO); there is nothing to apply for.
+- **Where:** GPUStack can only be reached from the university network. Outside the university Wi-Fi, connect to the university VPN first: [install and configure the VPN client](https://serviceportal.unibe.ch/esc?id=kb_article_view&sysparm_article=KB0010032) · [access to internal resources with VPN](https://www.unibe.ch/universitaet/campus__und__infrastruktur/rund_um_computer/internetzugang/zugang_auf_interne_ressourcen_mit_vpn/index_ger.html).
+
+### In the browser
+
+1. Connect to the VPN (unless you are on the university network).
+2. Open [gpustack.unibe.ch](https://gpustack.unibe.ch) and click **Log in with SSO**.
+3. Sign in with your Campus Account (the same login as for Outlook or ILIAS).
+4. In the *Playground* you can chat with the models and try them out.
+
+### From your own programs (API)
+
+1. In GPUStack, click the person icon at the top right, then **API Keys**, then **+ Add API Key**.
+2. Give the key a name, choose how long it is valid (for example one month) and, under *Model Access*, the models it may use. Click **Save**.
+3. Copy the key immediately: it is shown only once. It takes about a minute before it works.
+4. Use `https://gpustack.unibe.ch/v1` as the base URL in any tool or library that speaks the OpenAI API, together with your key.
+
+```python
+from openai import OpenAI
+
+client = OpenAI(base_url="https://gpustack.unibe.ch/v1", api_key="YOUR_KEY")
+answer = client.chat.completions.create(
+    model="gpt-oss-120b",
+    messages=[{"role": "user", "content": "Summarise this paragraph: ..."}],
+)
+print(answer.choices[0].message.content)
+```
+
+::: {.callout-warning title="Keep your key secret"}
+An API key works like a password. Never send it by e-mail or chat and never upload it to GitHub. If it gets out, delete it in GPUStack and create a new one.
+:::
+
+A step-by-step guide that uses GPUStack for an AI agent on your own computer is [unibe-agent](https://thodel.github.io/unibe-agent/) (in German).
+
+## Models
+
+The models available on 10 December 2026. The list changes; GPUStack itself (or `GET /v1/models` through the API) shows the current state.
+
+| Model | What it does |
+|---|---|
+| `gpt-oss-120b` | Text: large general-purpose language model |
+| `qwen3.8-27b` | Text and images; a reasoning model (see the note below) |
+| `qwen4-35b-a3b` | Text |
+| `lfm2.5-24b-a2b` | Text; writes its reasoning into the answer |
+| `inkling-2-mini` | Text: small language model |
+| `internvl3-8b-instruct` | Images and text |
+| `faster-whisper-large-v3` | Speech to text (transcription) |
+| `moss-transcribe-diarize` | Speech to text |
+| `qwen3-embedding-4b` | Embeddings for semantic search |
+| `jina-reranker-v2-base-multilingual` | Reranking of search results |
+
+::: {.callout-note title="Reasoning models"}
+Reasoning models such as `qwen3.8-27b` think before they answer and can use up thousands of tokens doing so. If an answer comes back empty, raise `max_tokens`, or switch thinking off through the API with `extra_body={"chat_template_kwargs": {"enable_thinking": False}}`.
+:::
+
+## Good to know
+
+- Text and image models make mistakes. Check every output, and for analyses run the task several times and compare the results (see the [guidelines](../index.qmd)).
+- Even on the university's servers, generative AI uses a lot of energy. Where a smaller tool does the job (for example a classic NLP method), use it.
+- In spring 2027 the workshop *Hands-on Local Generative AI for the Unibe Community* (KSL 531184, 4 March 2027) gives a hands-on introduction to GPUStack; see the [spring semester overview](../../fs2027/index.qmd#digital-injustice-workshops).
