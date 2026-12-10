@@ -29,7 +29,7 @@ There is no DH Lab in the spring semester. The final-year meetings take place as
 | **Text Recognition: Dealing with Text Programmatically** | Seminar (EN) | 6 | Wednesdays 13:00–17:00: 7 April, 28 April, 5, 12, 19, 26 May, 2 June | Unitobler (room tba) | 530332 |
 | **From Data to Knowledge: Introduction to Data Analysis Using (Linked) Open Data** (Francesco Beretta) | Seminar (EN) | 6 | Tuesdays 14:15–16:00, 23 February – 1 June, each followed by an optional hour for exercises and Q&A (16:00–17:00); on 23 February the networking meeting is part of the course | tba | 531014 |
 | **Past Futures: Tracing Born-Digital Sources and the Making of Knowledge** (Moritz Mähr, Adrian Demleitner) | Colloquium (EN) | 3 | Wednesdays 13:00–15:00: 24 February, then 10 March – 2 June; registration until 18 February | tba | 531177 |
-| **Alt-Soc** (with Digital In/Justice) | Microcourse | 0.5 | one half day, date tba | tba | not yet in KSL |
+| **Alt-Soc: What Even Is Social Media? Alternative Approaches to Social Media Infrastructures** (Adrian Demleitner; with Digital In/Justice) | Microcourse, PPP (EN) | 0.5 | Thu 29 April 2027, 14:15–17:30 | tba | 531186 |
 
 ### Text encoding (Editorial Studies)
 
@@ -72,13 +72,12 @@ The data management and IIIF workshops take place at the University Library Bern
 
 ## Digital In/Justice workshops
 
-Four half-day workshops of the *Digital In/Justice* series, each worth 0.5 ECTS and booked individually in KSL.
+Half-day workshops of the *Digital In/Justice* series, each worth 0.5 ECTS and booked individually in KSL. A further workshop of the series, *Alt-Soc* (Thu 29 April, 531186), counts as a PPP microcourse and is listed under [seminars and colloquia](#seminars-and-colloquia).
 
 | Date | Time | Workshop | Instructor | KSL |
 |---|---|---|---|---|
 | Thu 4 March 2027 | 14:15–17:30 | Hands-on Local Generative AI for the Unibe Community | Elena Spadini | 531184 |
 | Thu 18 March 2027 | 14:15–17:30 | Designing for Digital Justice: Rethinking Technologies Together | Tommaso Elli | 531185 |
-| Thu 29 April 2027 | 14:15–17:30 | What Even Is Social Media? A Workshop on Alternative Approaches to Social Media Infrastructures | Adrian Demleitner | 531186 |
 | Thu 13 May 2027 | 14:15–17:30 | Own Your AI Stack: Agents | David Herrmann | 531187 |
 
 ## Networking meeting (Application module)
@@ -172,10 +171,14 @@ This research colloquium brings together MA and PhD students from Digital Humani
 
 The colloquium emphasizes the relationship between digital sources, their technical and institutional conditions, and the knowledge produced through their analysis. It provides a space for methodological reflection and development, interdisciplinary exchange, practical engagement with born-digital sources, and constructive feedback on research in progress. Participants do not need an existing research project involving born-digital sources; they may also bring methodological questions or work with examples provided by the session leads.
 
-### Alt-Soc
-*Microcourse · 0.5 ECTS · one half day · with Digital In/Justice*
+### Alt-Soc: What Even Is Social Media? Alternative Approaches to Social Media Infrastructures
+*Microcourse (PPP) · 0.5 ECTS · Adrian Demleitner · with Digital In/Justice · in English · Thu 29 April 2027, 14:15–17:30*
 
-*Description to follow.*
+Various events and insights have sensitised many regular users of popular social media platforms to their problems, from large-scale, ethically questionable psychological experiments and lawsuits over algorithms that foster dependency in teenagers to the spread of false information and the instigation of violence and oppression against minorities.
+
+But after all, social media is just simple software that organises the exchange of text and media between users of the same platform. The desire for exchange, collaboration, and communication in a shared digital environment has been present since the early days of computing and the advent of the Unix operating system, which included such possibilities from the start. Our dependency on profit-driven companies, with their extractivist drive to serve shareholders no matter the cost, is in stark contrast to the relatively simple, long-solved problem of sharing and communication among participants in the same digital environment.
+
+Recent socio-political and technological developments have made alternative approaches to social media popular again. These range from very small-scale tilde (~) server communities to the Black-owned Bluesky alternative BlackSky and, of course, the Fediverse, a decentralised and federated form of social media whose best-known platform is Mastodon. This workshop will highlight some of these projects and approaches, explain how to join or set up such infrastructures, and showcase a practical example of running a Mastodon server at home with minimal investment. The workshop will conclude with extended discussions and the organisation of follow-ups and support groups to put into practice what was learned and talked about.
 
 ### A Hands-on Introduction to Text Encoding with XML According to the TEI Guidelines
 *Exercise · 6 ECTS (variant [DH]) · Silvio Raciti · Editorial Studies · in German · Fridays 10:00–14:00, every other week*
@@ -253,15 +256,6 @@ In this module we will look at what participatory design is, where it comes from
 
 The module mixes short lectures with hands-on activities. No previous knowledge is required.
 
-#### What Even Is Social Media? Alternative Approaches to Social Media Infrastructures
-*Digital In/Justice · 0.5 ECTS · Adrian Demleitner · Thu 29 April 2027, 14:15–17:30*
-
-Various events and insights have sensitised many regular users of popular social media platforms to their problems, from large-scale, ethically questionable psychological experiments and lawsuits over algorithms that foster dependency in teenagers to the spread of false information and the instigation of violence and oppression against minorities.
-
-But after all, social media is just simple software that organises the exchange of text and media between users of the same platform. The desire for exchange, collaboration, and communication in a shared digital environment has been present since the early days of computing and the advent of the Unix operating system, which included such possibilities from the start. Our dependency on profit-driven companies, with their extractivist drive to serve shareholders no matter the cost, is in stark contrast to the relatively simple, long-solved problem of sharing and communication among participants in the same digital environment.
-
-Recent socio-political and technological developments have made alternative approaches to social media popular again. These range from very small-scale tilde (~) server communities to the Black-owned Bluesky alternative BlackSky and, of course, the Fediverse, a decentralised and federated form of social media whose best-known platform is Mastodon. This workshop will highlight some of these projects and approaches, explain how to join or set up such infrastructures, and showcase a practical example of running a Mastodon server at home with minimal investment. The workshop will conclude with extended discussions and the organisation of follow-ups and support groups to put into practice what was learned and talked about.
-
 #### Own Your AI Stack: Agents
 *Digital In/Justice · 0.5 ECTS · David Herrmann · Thu 13 May 2027, 14:15–17:30*
 
@@ -286,7 +280,7 @@ Some familiarity with the command line is useful. Programming experience is not 
 | 5 April | Bots | Data to Knowledge | Text Recognition · Past Futures · PPP: Open Access II | | TEI |
 | 12 April | Bots | Data to Knowledge | Past Futures | | |
 | 19 April | Bots | Data to Knowledge · Final year: status report · DHCH doctoral afternoon | Past Futures | | TEI |
-| 26 April | Bots | Data to Knowledge | Text Recognition · Past Futures | DIJ: Social Media | Aarau (online) |
+| 26 April | Bots | Data to Knowledge | Text Recognition · Past Futures | PPP: Alt-Soc | Aarau (online) |
 | 3 May | Bots (full day) | Data to Knowledge | Text Recognition · Past Futures · PPP: IIIF | *Ascension Day* | Aarau (online) · TEI |
 | 10 May | Bots | Data to Knowledge | Text Recognition · Past Futures | DIJ: Agents | Aarau (Stadtmuseum Aarau) |
 | 17 May | *Whit Monday* | Data to Knowledge | Text Recognition · Past Futures | | Aarau (Bern) · TEI |

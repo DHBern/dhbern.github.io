@@ -84,11 +84,12 @@ window.DH_COURSES = [
   },
   {
     id: "fs27-altsoc", specialisations: ["culture"], semester: "FS2027", kind: "workshop", ects: 0.5,
-    title: "[PPP] Alt-Soc (microcourse, with Digital In/Justice)",
-    lecturers: "", language: "tba", ksl: "",
+    title: "[PPP] Alt-Soc: What Even Is Social Media? Alternative Approaches to Social Media Infrastructures",
+    lecturers: "Adrian Demleitner", language: "EN", ksl: "531186",
     block: "application", programmes: ["major"],
-    tba: "one half day, date tba",
-    url: "../fs2027/index.html#alt-soc"
+    dates: [{ date: "2027-04-29", start: "14:15", end: "17:30" }],
+    note: "with Digital In/Justice",
+    url: "../fs2027/index.html#alt-soc-what-even-is-social-media-alternative-approaches-to-social-media-infrastructures"
   },
   {
     id: "fs27-intro-lecture", semester: "FS2027", kind: "online", ects: 3,
@@ -141,9 +142,6 @@ window.DH_COURSES = [
   { id: "fs27-dij-justice", semester: "FS2027", kind: "workshop", ects: 0.5, title: "[Digital In/Justice] Designing for Digital Justice: Rethinking Technologies Together",
     lecturers: "Tommaso Elli", language: "EN", ksl: "531185", block: "none", programmes: ["major", "minor"],
     dates: [{ date: "2027-03-18", start: "14:15", end: "17:30" }], url: "../fs2027/index.html#digital-injustice-workshops" },
-  { id: "fs27-dij-social", semester: "FS2027", kind: "workshop", ects: 0.5, title: "[Digital In/Justice] What Even Is Social Media? Alternative Approaches to Social Media Infrastructures",
-    lecturers: "Adrian Demleitner", language: "EN", ksl: "531186", block: "none", programmes: ["major", "minor"],
-    dates: [{ date: "2027-04-29", start: "14:15", end: "17:30" }], url: "../fs2027/index.html#digital-injustice-workshops" },
   { id: "fs27-dij-agents", semester: "FS2027", kind: "workshop", ects: 0.5, title: "[Digital In/Justice] Own Your AI Stack: Agents",
     lecturers: "David Herrmann", language: "EN", ksl: "531187", block: "none", programmes: ["major", "minor"],
     dates: [{ date: "2027-05-13", start: "14:15", end: "17:30" }], url: "../fs2027/index.html#digital-injustice-workshops" },
