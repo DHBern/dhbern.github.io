@@ -2,7 +2,7 @@
 title: "Studying Digital Humanities in Bern"
 subtitle: "MA Major (90 ECTS) and MA Minor (30 ECTS): what to take, and when"
 date: "2026-11-11"
-date-modified: "2026-11-19"
+date-modified: "2026-12-10"
 ---
 
 The University of Bern offers Digital Humanities at Master's level as a **Major (90 ECTS, four semesters)** and as a **Minor (30 ECTS)** that is combined with a Major in another subject. Both are taught at the Digital Humanities Center (Walter Benjamin Kolleg).
@@ -20,6 +20,8 @@ You can start in either semester, but we **strongly encourage starting in the au
 **Applying:** [how to apply](application/index.qmd) – requirements, deadlines, fees, and a check that works out your steps
 
 **Semester overviews:** [Spring 2027](fs2027/index.qmd) · [Autumn 2027](hs2027/index.qmd) · **[FAQ](#faq)**
+
+**Generative AI:** [how we expect it to be used and documented](generative-ai/index.qmd), and [GPUStack](generative-ai/gpustack/index.qmd), the university's own AI service
 
 **Questions about your study plan:** Adrian Demleitner, head of study programmes ([adrian.demleitner@unibe.ch](mailto:adrian.demleitner@unibe.ch))
 

@@ -1,0 +1,37 @@
+---
+title: "Generative AI in your studies"
+subtitle: "How we expect generative AI to be used and documented in the Digital Humanities programmes"
+date: "2026-12-10"
+date-modified: "2026-12-10"
+toc: true
+---
+
+Using generative AI in the Digital Humanities programmes is **allowed in principle**. Responsibility for all outputs remains with you, the student.
+
+## Documenting your use
+
+In every document you submit as an assessment in Digital Humanities, we expect a **short statement on your use of generative AI**, just as you would document the use of conventional machine learning (for example a PyLaia model on Transkribus).
+
+Digital Humanities is concerned with the reflected use of computational systems, and of algorithms in particular. We therefore recommend that you **discuss the systems you used in the methods chapter and in the evaluation or concluding chapters**.
+
+When you use generative AI for an analysis, we recommend that you **run the task several times and compare the outputs**.
+
+## Principles
+
+- Generative AI is a versatile set of tools that can be useful in the Digital Humanities in many ways.
+- Generative AI replaces neither independent thinking nor the analysis of problems nor the search for ways to solve them.
+- The ability of generative AI to handle data such as images, texts or tables can – and should – be used deliberately.
+
+## Nota bene
+
+- Using generative AI consumes more energy, and more resources in general, than alternative methods (for example from natural language processing).
+- Commercial systems are mostly subject to other legal systems and pass data on to intelligence services and other government bodies on request.
+- Large AI companies concentrate immense resources, and with them power.
+
+## Which systems to use
+
+We suggest using **fully local systems or systems run by the university**, in particular **[GPUStack of the University of Bern](gpustack/index.qmd)**: your texts stay on the university's servers. The page on GPUStack explains how to get access and which models are available.
+
+In spring 2027 the workshop *Hands-on Local Generative AI for the Unibe Community* (KSL 531184, 4 March 2027) introduces GPUStack; see the [spring semester overview](../fs2027/index.qmd#digital-injustice-workshops).
+
+For the university-wide rules and further resources, see the University Library's page [AI in academic work](https://www.ub.unibe.ch/services/ai_in_academic_work/index_eng.html).

@@ -45,6 +45,8 @@ website:
             href: teaching/fs2027/index.qmd
           - text: Autumn semester 2027
             href: teaching/hs2027/index.qmd
+          - text: Generative AI in your studies
+            href: teaching/generative-ai/index.qmd
           - text: '---'
           - text: Introduction to Digital Humanities
             href: https://dhbern.github.io/introduction-to-dh/
