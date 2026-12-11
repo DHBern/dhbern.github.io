@@ -56,8 +56,7 @@ The release lists the checksums of all files in `SHA256SUMS`. Version 0.10.1 is 
 ### Linux
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/DHBern/unibe-openhands/main/install.sh
-bash install.sh
+curl -fsSLO https://raw.githubusercontent.com/DHBern/unibe-openhands/main/install.sh && bash install.sh
 ```
 
 The script downloads the latest release, checks its checksum and sets everything up; it does not need `sudo`, but your account must be allowed to use Docker (group `docker`). Then `unibe-openhands open` opens the interface in your browser, `unibe-openhands doctor` runs a diagnosis and `unibe-openhands down` stops it.
@@ -70,7 +69,7 @@ The script downloads the latest release, checks its checksum and sets everything
 
 ## Skills and extensions
 
-- **Skills** teach the agent a particular task (for example drafting e-mail replies, or Word documents in the University of Bern's corporate design). Install one with `unibe-openhands skill install` followed by its name; it is then available in every new conversation.
+- **Skills** teach the agent a particular task (for example drafting e-mail replies, or Word documents in the University of Bern's corporate design). On macOS and Linux, install one in the terminal with `unibe-openhands skill install` followed by its name; it is then available in every new conversation. On Windows this command is not available yet: download the skill's zip from the repository, unpack it and put the folder into the OpenHands skills folder.
 - **Extensions** are separate programs next to OpenHands (for example *live-notes* for macOS, which takes notes from meetings).
 
 The current list is in the [repository](https://github.com/DHBern/unibe-openhands#skills).
