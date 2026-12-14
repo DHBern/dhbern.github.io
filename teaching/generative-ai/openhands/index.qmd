@@ -2,7 +2,7 @@
 title: "UniBE OpenHands: an AI agent on your own computer"
 subtitle: "OpenHands for macOS, Windows and Linux, with the language models on the University of Bern's GPUStack"
 date: "2026-12-10"
-date-modified: "2026-12-10"
+date-modified: "2026-12-14"
 toc: true
 ---
 
@@ -21,7 +21,7 @@ UniBE OpenHands is experimental. It is provided as is, without any warranty and 
 :::
 
 ::: {.callout-tip title="Download"}
-**Current version: 0.10.1** (10 December 2026) · [Release page](https://github.com/DHBern/unibe-openhands/releases/latest) · Repository with skills and extensions: [github.com/DHBern/unibe-openhands](https://github.com/DHBern/unibe-openhands)
+**[Latest release](https://github.com/DHBern/unibe-openhands/releases/latest){#oh-latest}**[]{#oh-version} · Repository with skills and extensions: [github.com/DHBern/unibe-openhands](https://github.com/DHBern/unibe-openhands)
 :::
 
 ## What you need
@@ -32,24 +32,24 @@ UniBE OpenHands is experimental. It is provided as is, without any warranty and 
 
 | System | Also needs | Download |
 |---|---|---|
-| macOS 13 or newer | nothing else | [UniBE-OpenHands-0.10.1.dmg](https://github.com/DHBern/unibe-openhands/releases/download/v0.10.1/UniBE-OpenHands-0.10.1.dmg) |
-| Windows 10/11 | [Docker Desktop](https://docs.docker.com/desktop/setup/install/windows-install/) with Linux containers | [UniBE-OpenHands-0.10.1-Setup.exe](https://github.com/DHBern/unibe-openhands/releases/download/v0.10.1/UniBE-OpenHands-0.10.1-Setup.exe) |
+| macOS 13 or newer | nothing else | [`.dmg` from the latest release](https://github.com/DHBern/unibe-openhands/releases/latest){#oh-dmg} |
+| Windows 10/11 | [Docker Desktop](https://docs.docker.com/desktop/setup/install/windows-install/) with Linux containers | [`-Setup.exe` from the latest release](https://github.com/DHBern/unibe-openhands/releases/latest){#oh-exe} |
 | Linux | [Docker Engine](https://docs.docker.com/engine/install/) with the Compose plugin, `python3`, `curl` | `install.sh` (see below) |
 
-The release lists the checksums of all files in `SHA256SUMS`. Version 0.10.1 is based on OpenHands agent-canvas 1.38.0 and comes with the models `qwen3.8-27b` (default), `gpt-oss-120b` and `qwen4-35b-a3b`.
+The download links always point to the [latest release](https://github.com/DHBern/unibe-openhands/releases/latest); its notes say what changed, and `SHA256SUMS` lists the checksums of all files. If you already have an older version, install the new file the same way as the first time: conversations, keys and settings are kept.
 
 ## Installing
 
 ### macOS
 
 1. Open the DMG and drag the app into *Applications*.
-2. Start the app. It is not registered with Apple: on the first start, choose *Open Anyway* under System Settings → Privacy & Security.
+2. Start the app. It is not registered with Apple: on the first start macOS says it could not verify the app. Click *Done*, then go to System Settings → Privacy & Security and choose *Open Anyway* at the very bottom. The DMG contains a short first-start guide next to the app.
 3. The setup assistant asks for your GPUStack key and a working folder and sets up the rest.
 
 ### Windows
 
 1. Install Docker Desktop and start it once.
-2. Run `UniBE-OpenHands-0.10.1-Setup.exe`. The installer is not signed: when Windows shows "Windows protected your PC", choose *More info* → *Run anyway*. No administrator rights are needed.
+2. Run the `-Setup.exe` file. The installer is not signed: when Windows shows "Windows protected your PC", choose *More info* → *Run anyway*. No administrator rights are needed.
 3. At the end the setup opens in a window: enter your key and wait.
 4. Afterwards, start it from the Start menu → *UniBE OpenHands*.
 
@@ -61,7 +61,9 @@ curl -fsSLO https://raw.githubusercontent.com/DHBern/unibe-openhands/main/instal
 
 The script downloads the latest release, checks its checksum and sets everything up; it does not need `sudo`, but your account must be allowed to use Docker (group `docker`). Then `unibe-openhands open` opens the interface in your browser, `unibe-openhands doctor` runs a diagnosis and `unibe-openhands down` stops it.
 
-## Known limitations (0.10.1)
+## Known limitations
+
+As of version 0.10.3 (December 2026); the [notes of the latest release](https://github.com/DHBern/unibe-openhands/releases/latest) give the current state.
 
 - The app and the installer are not signed; macOS and Windows warn on the first start.
 - Windows has not yet been tested throughout with Docker Desktop; updates and the commands for skills and sources are still missing there.
@@ -77,3 +79,29 @@ The current list is in the [repository](https://github.com/DHBern/unibe-openhand
 ## Using it responsibly
 
 The agent works with your files and can run commands: give it a folder for the task, not your whole home directory, and check what it produces. Our [guidelines on generative AI in your studies](../index.qmd) apply, including the statement on its use in work you submit.
+
+```{=html}
+<script>
+// Fill in the version and direct file links of the latest release.
+// Without JavaScript, or if GitHub does not answer, the links keep pointing to /releases/latest.
+(function () {
+  var api = "https://api.github.com/repos/DHBern/unibe-openhands/releases/latest";
+  fetch(api, { headers: { Accept: "application/vnd.github+json" } })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (rel) {
+      var v = (rel.tag_name || "").replace(/^v/, "");
+      var day = rel.published_at ? new Date(rel.published_at).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : "";
+      var ver = document.getElementById("oh-version");
+      if (ver && v) ver.textContent = ": version " + v + (day ? " (" + day + ")" : "");
+      function link(id, re) {
+        var a = document.getElementById(id);
+        var asset = (rel.assets || []).filter(function (x) { return re.test(x.name); })[0];
+        if (a && asset) { a.setAttribute("href", asset.browser_download_url); a.textContent = asset.name; }
+      }
+      link("oh-dmg", /\.dmg$/);
+      link("oh-exe", /-Setup\.exe$/);
+    })
+    .catch(function () {});
+})();
+</script>
+```
