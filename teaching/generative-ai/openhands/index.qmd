@@ -48,10 +48,23 @@ The download links always point to the [latest release](https://github.com/DHBer
 
 ### Windows
 
-1. Install Docker Desktop and start it once.
-2. Run the `-Setup.exe` file. The installer is not signed: when Windows shows "Windows protected your PC", choose *More info* → *Run anyway*. No administrator rights are needed.
-3. At the end the setup opens in a window: enter your key and wait.
-4. Afterwards, start it from the Start menu → *UniBE OpenHands*.
+1. **Before anything else**, install [Docker Desktop](https://docs.docker.com/desktop/setup/install/windows-install/) and start it. Wait until Docker Desktop shows *Engine running*, and leave it running. The setup checks Docker first and stops if it is missing or not ready.
+2. Connect to the university network or the VPN, and have your GPUStack key ready.
+3. Run the `-Setup.exe` file. The installer is not signed: when Windows shows "Windows protected your PC", choose *More info* → *Run anyway*. No administrator rights are needed.
+4. At the end, the setup opens in a PowerShell window. Its messages are in German. Paste your key only when the window asks for it with `Schlüssel (Eingabe unsichtbar)`: right-click or press Ctrl+V, then press Enter. Nothing appears while you paste; this is intended.
+5. Afterwards, start it from the Start menu → *UniBE OpenHands*.
+
+::: {.callout-warning}
+## If the setup stops
+
+A line starting with ✗ followed by a prompt such as `PS C:\…>` means the setup has stopped. Typical messages are `Docker fehlt` (Docker is missing) or `Docker antwortet nicht` (Docker is not ready yet).
+
+**Do not type or paste anything at that prompt, least of all your key.** PowerShell would treat it as a command, show it in plain text and save it in its history.
+
+Fix what the message names, close the window and start Start menu → *UniBE OpenHands einrichten* again.
+
+If your key did end up at the prompt, delete it under *API Keys* on [gpustack.unibe.ch](https://gpustack.unibe.ch) and create a new one.
+:::
 
 ### Linux
 
