@@ -1,0 +1,40 @@
+---
+title: "Who Owed Whom? The Scharnachtal Debt Book"
+subtitle: "A nobleman's account book from Lake Thun (1416–1428), read by a machine and drawn as a network"
+image: "schuldennetzwerk.png"
+image-alt: "Network drawing: the writer of the debt book in the centre, his debtors to the left, his creditors to the right"
+author:
+  - Tobias Hodel
+type: "Research in Machine Learning and Artificial Intelligence"
+status: ongoing
+tags: [HTR, Vision-Language Models, Transkribus, Network Analysis, Entity Linking, Accounts]
+categories:
+  - Project
+  - Demonstrator
+page-layout: full
+toc: false
+other-links:
+  - text: 'Debt book (website, in German)'
+    icon: globe
+    href: https://dhbern.github.io/scharnachtal-schuldenbuch/
+  - text: 'Debt network'
+    icon: diagram-3
+    href: https://dhbern.github.io/scharnachtal-schuldenbuch/#/netz
+  - text: 'GitHub repository'
+    icon: github
+    href: https://github.com/DHBern/scharnachtal-schuldenbuch
+---
+
+Two narrow booklets in the State Archives of Bern (DQ 336 and DQ 337) record what a lord of Scharnachtal owed and was owed between 1416 and 1428: by craftsmen and innkeepers in Thun, by people from Oberhofen, Interlaken and Grindelwald, by the monastery, his own servants and his brother. The debt stands on the left of an opening, what was paid towards it on the right. What was settled, he crossed out.
+
+The website shows every opening with its image and text, short summaries in modern German, and registers of 470 persons, groups and institutions and 46 places. Where possible they are linked to [Vernetzte Vormoderne](https://thodel.github.io/vernetzte-vormoderne/) and the Historical Dictionary of Switzerland.
+
+[![](schuldennetzwerk.png){fig-alt="Network drawing: the writer of the debt book in the centre, his debtors to the left, his creditors to the right"}](https://dhbern.github.io/scharnachtal-schuldenbuch/#/netz)
+
+The [debt network](https://dhbern.github.io/scharnachtal-schuldenbuch/#/netz) draws who owes whom, and who pays or delivers to whom. With the writer taken out, it shows the people through whose hands payments passed, among them Kuno Schilling, Hans Balmer and the bailiff of Unspunnen.
+
+## How it was made
+
+The text was read by Claude Opus 5.6 in two independent passes. Where they disagreed with each other or with a transcription of 2019, the image decided. Summaries, registers, links and the network come from the same model; for the network, every entry was read three times. **None of it has been checked by hand.**
+
+Images: Staatsarchiv Bern, DQ 336 and DQ 337.
