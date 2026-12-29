@@ -1,7 +1,6 @@
 ---
 title: "Who Owed Whom? The Scharnachtal Debt Book"
 subtitle: "A nobleman's account book from Lake Thun (1416–1428), read by a machine and drawn as a network"
-description: "A nobleman's account book from Lake Thun (1416–1428), read by a machine and drawn as a network of debts and payments."
 image: "schuldennetzwerk.png"
 image-alt: "Network drawing: the writer of the debt book in the centre, his debtors to the left, his creditors to the right"
 author:
